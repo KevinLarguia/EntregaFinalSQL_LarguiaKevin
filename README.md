@@ -15,7 +15,7 @@
 9. [Informe Analítico (Power BI)](#informe-analítico-power-bi)
 10. [Herramientas y Tecnologías](#herramientas-y-tecnologías)
 
-----
+-----
 
 ## Introducción
 El presente proyecto desarrolla una infraestructura de datos relacional para gomitas.sf, un emprendimiento ubicado en Santa Fe Capital especializado en la comercialización de arreglos y mesas dulces de golosinas. El sistema centraliza la operativa de ventas, el control de stock de insumos y el seguimiento logístico en la región.
